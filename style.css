@@ -1,0 +1,253 @@
+
+
+
+
+@keyframes fade{
+
+
+    from{
+    
+      
+    width: 0%;
+    height: 0%;
+    
+    }
+    
+    to{
+    
+        width: 95%;
+        height: 0% ;
+    
+    }
+    
+    
+    
+    }
+
+
+
+
+
+.Menu-dinamico {
+
+    display:none;
+    animation-duration: 0.7s;
+    animation-timing-function:linear;
+    width:95%;
+    background-color: hsla(0, 0%, 0%, 0.200);
+    justify-items: end;
+    padding: 1rem;
+    text-transform: uppercase;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    list-style-type: none;
+    position: relative;
+   
+    
+
+    background-image: url(imagens/fachada2.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+ 
+}
+
+
+
+.img_menu{
+
+margin:0;
+align-self: center;
+
+position: absolute;
+}
+
+.div_pai{
+  
+
+    z-index:-20;
+    text-wrap: initial;
+    text-align: center;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-top:3%;
+    background-image: url(imagens/icones/02.png);
+    background-repeat: no-repeat;
+  width:100%;
+   background-size:cover;
+   background-position: 100%;
+   display: block;
+   
+
+}
+
+.div_btn{
+
+
+    background-color: rgba(4, 243, 72, 0.305);
+ 
+    justify-self: center;
+    border-radius: 20px;
+    width: 150px;
+    height: 60px;
+    align-content: center;
+ 
+}
+
+a {
+  
+   text-decoration: none;
+    color: white;
+}
+
+.ul_menu{
+
+    display: flex;
+    gap:1rem;
+    justify-content: flex-end;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    color: white;
+    list-style: none;
+    
+    
+}
+
+h3{
+
+    font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+
+body{
+
+
+background-color: rgba(0, 0, 0, 0.777);
+
+}
+
+.div_pai h1{
+
+   
+    color: white;
+    text-shadow: 20px,20px,20px,black;
+
+}
+
+.imagem-fixa{
+
+    position: fixed;
+     top:90%;
+     left: 80%;
+    width: 70%;
+    height: auto;
+    opacity: 50%;
+
+}
+
+.p_artigo a{
+
+    
+    color: rgba(250, 235, 215, 0.842);
+}
+
+.p_artigo{
+   color: rgba(240, 248, 255, 0.844);
+    text-align: left;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+  text-decoration: solid;
+}
+
+
+.div_btn2{
+
+background-color: rgb(243, 76, 4);
+width: 80px;
+height: 30px;
+align-content: center;
+text-align: center;
+border-radius: 25px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 10px;
+
+}
+
+h3{
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.724);
+
+
+  }
+
+.ul_footer{
+    
+display: flex;
+gap: 2rem;
+justify-content: center;
+    background-color: rgba(10, 10, 10, 0.226);
+    margin-top: 5rem;
+    padding: 50px;
+  }
+
+  .btn_enviar{
+
+  width: 100px;
+  height: 60px;
+background-color: rgb(243, 76, 4); 
+ text-align: center;
+ align-content: center;
+ border-radius: 25px;
+ margin-top: 5%;
+ text-decoration: none;
+
+  }
+
+  .btn_enviar{
+
+    width: 100px;
+    height: 6%;
+  background-color: rgb(243, 76, 4); 
+   text-align: center;
+   align-content: center;
+   border-radius: 25px;
+   margin-top: 5%;
+   font-size: 10px;
+   
+  
+    }
+
+    .container_album {
+    
+
+      background-color: rgba(0, 0, 0, 0.462);
+      white-space: nowrap;
+      max-width: 800px;
+      height: 425px; 
+      border: 2px solid #ccc;
+      border-radius: 8px;
+     padding-top:10%;
+     overflow-x: scroll;
+    
+    
+     scroll-snap-type: x mandatory;
+ 
+    }
+
+    .container_img{
+
+      display: inline-block;
+    
+  
+   
+    }
+
+    #imagem3:checked{
+
+     
+    width: 50%;
+
+
+    }
+
+    

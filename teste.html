@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+</head>
+
+
+
+<body>
+    
+<div class="pai">
+
+
+<div class="filho" id="ca">
+
+
+<img id="imagem1" src="imagens/fachada2.PNG" alt="">
+<img id="imagem2" src="imagens/fachada2.PNG" alt="">
+<img id="imagem3" src="imagens/fachada2.PNG" alt="">
+<img id="imagem4" src="imagens/fachada2.PNG" alt="">
+
+
+</div>
+ 
+
+ 
+</div>
+
+
+
+<div class="container">
+
+
+    <div > <a href="">Proxima</a></div>
+
+
+
+
+    <button id="btn">Clicar-botao</button>
+    <label id="contador-label">0</label>
+</div>
+
+
+
+<style>
+
+
+
+.pai{
+overflow-x: scroll;
+white-space: nowrap;
+
+
+   }
+
+   .filho img{
+
+  width: 100%;
+
+   }
+   
+
+</style>
+
+
+
+
+
+
+
+
+<script>
+
+
+// 1. Inicializa a variável de contagem.
+let contador = 0;
+
+// 2. Seleciona o botão usando o seu ID.
+const botao = document.getElementById('btn');
+
+// 3. Define a função que será executada a cada clique.
+function contarClique() {
+  // 4. Incrementa o contador.
+  contador++;
+  
+  // 5. Exibe a contagem atual no console.
+  console.log(`Você clicou no botão ${contador} vezes.`);
+}
+
+// 6. Adiciona um "ouvinte de evento" ao botão.
+//    Ele chama a função `contarClique` toda vez que o botão é clicado.
+botao.addEventListener('click', contarClique);
+
+
+
+</script>
+</body>
+</html>
